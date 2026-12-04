@@ -1,0 +1,23 @@
+{
+    "date": "2026-12-02",
+    "time": "7:43:20",
+    "total_lbs": "1079318",
+    "yearly_lbs": 88317.0,
+    "squat_recent": 255.36332179930798,
+    "squat_alltime": [
+        337.5,
+        "2021-09-16"
+    ],
+    "Bench_recent": 234.54545454545453,
+    "Bench_alltime": [
+        253.125,
+        "2021-09-16"
+    ],
+    "deadlift_recent": 291.1764705882353,
+    "deadlift_alltime": [
+        371.25,
+        "2021-10-02"
+    ],
+    "year_pullups": 175,
+    "total_pullups": 1015
+}
