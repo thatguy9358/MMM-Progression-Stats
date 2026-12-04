@@ -19,7 +19,7 @@ module.exports = NodeHelper.create({
     const pyPath = path.join(__dirname, ".venv/bin/python");
 
     // Use 'python3' (or path to your virtual environment's python binary)
-    execFile([pyPath], [scriptPath] , (error, stdout, stderr) => {
+    execFile(pyPath, [scriptPath] , (error, stdout, stderr) => {
       if (error) {
         console.error("Python Error:", stderr || error);
         return;
