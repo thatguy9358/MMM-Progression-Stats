@@ -12,7 +12,7 @@ Module.register("MMM-Progression-Stats",{
 
     start: function() {
         //Run script on intilization
-        this.lb_data= "Running analysis";
+        this.lb_data= null;
         console.log('Running Startup');
         this.sendSocketNotification("RUN_PYTHON_SCRIPT");
         
@@ -35,7 +35,7 @@ Module.register("MMM-Progression-Stats",{
     getDom: function(){
         var wrapper = document.createElement("div");
          wrapper.innerHTML =
-        `<h1> Weightlifting Stats</h1><br>Total Pounds Lifted: ${this.data.total_lbs}<br>Pounds Lifted This Year: ${this.data.yearly_lbs}<br>`;
+        `<h1> Weightlifting Stats</h1><br>Total Pounds Lifted: ${this.lb_data.total_lbs}<br>Pounds Lifted This Year: ${this.lb_data.yearly_lbs}<br>`;
         return wrapper;
     }
 });
