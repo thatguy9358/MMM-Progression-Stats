@@ -15,6 +15,7 @@ Module.register("MMM-Progression-Stats",{
         this.show();
         this.data= "Running analysis";
         console.log('Running Startup');
+        this.getDom()
         this.sendSocketNotification("RUN_PYTHON_SCRIPT");
         
         //Re run periodically
@@ -34,6 +35,13 @@ Module.register("MMM-Progression-Stats",{
     },
     
     getDom: function(){
+        var wrapper = document.createElement("div");
+        wrapper.innerHTML =
+        '<h1> Weightlifting Stats Initializing';
+        return wrapper;
+    },
+
+    updateDom: function(){
         var wrapper = document.createElement("div");
         wrapper.innerHTML =
         '<h1> Weightlifting Stats</h1>\nTotal Pounds Lifted: ${this.data.total_lbs}\nPounds Lifted This Year: ${this.data.yearly_lbs}\n';
