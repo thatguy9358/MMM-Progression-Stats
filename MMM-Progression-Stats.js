@@ -26,7 +26,7 @@ Module.register("MMM-Progression-Stats",{
     socketNotificationReceived: function (notification, payload) {
         if (notification == "PROGRESSION_STATS"){
             console.log('data received');
-            Log.log(this.name + " received a socket notification: " + notification + " - Payload: " + payload);
+            Log.log(this.name + " received a socket notification: " + notification + " - Payload: " + JSON.stringify(payload));
             this.data = payload;
             this.updateDom();
         }
