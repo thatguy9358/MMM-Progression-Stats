@@ -1,6 +1,6 @@
-//progression-stats.js
+//MMM-Progression-Stats.js
 
-Module.register("progression-stats",{
+Module.register("MMM-Progression-Stats",{
     //Deafults
     defaults:{
         updateInterval: 120000 // Run every two minutes
