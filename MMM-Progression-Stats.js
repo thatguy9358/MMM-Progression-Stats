@@ -30,7 +30,7 @@ Module.register("MMM-Progression-Stats",{
             console.log('data received');
             Log.log(this.name + " received a socket notification: " + notification + " - Payload: " + JSON.stringify(payload));
             this.data = payload;
-            this.updateDOM();
+            this.updateDom();
         }
     },
     
@@ -40,7 +40,7 @@ Module.register("MMM-Progression-Stats",{
         return wrapper;
     },
 
-    updateDOM: function(){
+    updateDom: function(){
         var wrapper = document.createElement("div");
         wrapper.innerHTML =
         '<h1> Weightlifting Stats</h1>\nTotal Pounds Lifted: ${this.data.total_lbs}\nPounds Lifted This Year: ${this.data.yearly_lbs}\n';
