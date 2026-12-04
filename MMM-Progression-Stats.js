@@ -15,7 +15,7 @@ Module.register("MMM-Progression-Stats",{
         this.show();
         this.data= "Running analysis";
         console.log('Running Startup');
-        this.getDom()
+        this.getDom();
         this.sendSocketNotification("RUN_PYTHON_SCRIPT");
         
         //Re run periodically
