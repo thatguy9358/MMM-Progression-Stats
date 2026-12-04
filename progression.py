@@ -4,8 +4,8 @@ import json
 import numpy as np
 
 #GLOBAL VARIABLES
-CURRENT_DATA = './modules/MMM-Progession-Stats/progression_data.csv'
-PAST_RESULTS = './modules/MMM-Progession-Stats/results.json'
+CURRENT_DATA = './modules/MMM-Progression-Stats/progression_data.csv'
+PAST_RESULTS = './modules/MMM-Progression-Stats/results.json'
 
 rfile = open(PAST_RESULTS,mode='r')
 past_results = json.load(rfile)
