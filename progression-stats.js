@@ -31,4 +31,4 @@ Module.register("progression-stats",{
         '<h1> Weightlifting Stats</h1>\nTotal Pounds Lifted: ${this.data.total_lbs}\nPounds Lifted This Year: ${this.data.yearly_lbs}\n';
         return wrapper;
     }
-}):
+});
