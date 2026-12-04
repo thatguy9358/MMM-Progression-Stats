@@ -16,7 +16,7 @@ module.exports = NodeHelper.create({
   runPython: function () {
     const scriptPath = path.join(__dirname, "progression.py");
     //update this if path to virtual environment changes
-    const pyPath = path.join(__dirname, ".venv/Scripts/python.exe");
+    const pyPath = path.join(__dirname, ".venv/bin/python");
 
     // Use 'python3' (or path to your virtual environment's python binary)
     execFile([pyPath], [scriptPath] , (error, stdout, stderr) => {
