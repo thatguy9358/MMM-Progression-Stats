@@ -36,6 +36,7 @@ Module.register("MMM-Progression-Stats",{
     
     getDom: function(){
         var wrapper = document.createElement("div");
+        wrapper.innerHTML = 'hello world';
         return wrapper;
     },
 
