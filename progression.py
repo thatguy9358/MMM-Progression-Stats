@@ -158,13 +158,14 @@ def main():
         #Get Updated results
         new_results = get_updates()
         #Write Results to file
-        print(new_results)
         file = open(PAST_RESULTS, "w", encoding="utf-8")
         json.dump(new_results, file, indent=4)
-        return new_results
+        print(json.dumps(new_results))
+        return 1
     else:
         #if there is no new data just return current results file
-        return past_results
+        print(json.dumps(past_results))
+        return 1
 
 
 
