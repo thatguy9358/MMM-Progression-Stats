@@ -6,28 +6,35 @@ Module.register("MMM-Progression-Stats",{
         updateInterval: 120000 // Run every two minutes
     },
 
+    init: function(){
+        Log.log(this.name + "is initializing");
+    },
+
     start: function() {
         //Run script on intilization
-        this.data= null;
+        this.data= "Running analysis";
+        console.log('Running Startup');
         this.sendSocketNotification("RUN_PYTHON_SCRIPT");
         
         //Re run periodically
         setInterval(() => {
+            console.log('running refresh');
             this.sendSocketNotification("RUN_PYTHON_SCRIPT");
         }, this.config.updateInterval);
     },
 
     socketNotificationReceived: function (notification, payload) {
         if (notification == "PROGRESSION_STATS"){
+            console.log('data received');
+            Log.log(this.name + " received a socket notification: " + notification + " - Payload: " + payload);
             this.data = payload;
             this.updateDom();
         }
     },
     
     getDom: function(){
-        const wrapper = document.createElement("div");
-
-        wrapper.interHTML =
+        var wrapper = document.createElement("div");
+        wrapper.innerHTML =
         '<h1> Weightlifting Stats</h1>\nTotal Pounds Lifted: ${this.data.total_lbs}\nPounds Lifted This Year: ${this.data.yearly_lbs}\n';
         return wrapper;
     }
